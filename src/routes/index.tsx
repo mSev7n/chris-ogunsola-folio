@@ -5,7 +5,6 @@ import wedding from "@/assets/gallery/wedding-arch.jpg";
 import becca from "@/assets/gallery/portrait-becca.jpg";
 import davidoField from "@/assets/gallery/davido-field.jpg";
 import davidoLake from "@/assets/gallery/davido-lake.jpg";
-import portrait6 from "@/assets/gallery/portrait-6.png";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -347,7 +346,7 @@ const Journal = () => {
       tag: "Essay",
       title: "The corporate headshot, reconsidered.",
       date: "January 2026",
-      img: portrait6,
+      img: becca,
     },
   ];
   return (
